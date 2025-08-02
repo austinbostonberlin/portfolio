@@ -2,6 +2,8 @@ baseURL: "https://austinbostonberlin.github.io"
 languageCode: "en-us"
 title: "Hugo Profile"
 theme: hugo-profile
+contentDir: "exampleSite/content"
+staticDir: "exampleSite/static"
 
 outputs:
   home:
